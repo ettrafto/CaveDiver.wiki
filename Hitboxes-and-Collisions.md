@@ -1,6 +1,6 @@
 We are implementing damage hitboxes and physics hitboxes separately, following the general process outlined in this [YouTube video](https://youtu.be/vDbEfmPcv-Q).
 ### Collision Layers
-Godot has 16 built-in collision layers, and a matching set of masks. The collision layer represents what type of object the scene is, while the collision mask represents the types of objects the scene can collide with.
+Godot has 32 built-in collision layers, and a matching set of masks. The collision layer represents what type of object the scene is, while the collision mask represents the types of objects the scene can collide with.
 We will be using the layers as follows:
 1. World
 2. Player
