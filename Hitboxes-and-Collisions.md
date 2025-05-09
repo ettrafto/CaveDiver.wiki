@@ -10,10 +10,11 @@ We will be using the layers as follows:
 6. Player Hurtbox
 7. Mob Hurtbox
 8. Leylines
+9. Projectiles
 
 ### Physics Hitboxes/collisions
 These will be managed by using either a CollisionShape2D or a CollisionPolygon2D as a direct child node of the scene in question. This will be set to the appropriate collision layer of the type of object the scene represents (World, Player, Mob, etc), with the collision mask set to collide with the world and other creatures as appropriate.
-This will make use of the first 3 collision layers: World; Player; and Mob.
+This will make use of the first 3 collision layers: World; Player; and Mob; as well as layers 8 & 9 for leylines and projectiles.
 
 ### Damage Hitboxes
 A brief note on collision masks & layers:   
